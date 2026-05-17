@@ -1,64 +1,43 @@
-import Image from "next/image";
+import React from 'react';
+import Navbar from '../components/Navbar';
 
-export default function Home() {
+export default function Page() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.js file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <div className="min-h-screen bg-white" dir="rtl">
+      {/* شريط التنقل */}
+      <Navbar />
+
+      <main className="max-w-4xl mx-auto pt-14 px-6 flex flex-col items-center text-center">
+        {/* عنوان ترحيبي بتدرج لوني حماسي يشد العين */}
+        <h1 className="text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-purple-600 via-fuchsia-500 to-pink-500 mb-4 tracking-wide animate-pulse">
+          ✨ لعيّ تخصصكِ.. واصنعي مستقبلكِ المشرق ✨
+        </h1>
+        
+        <p className="text-gray-800 text-xl font-medium max-w-2xl mb-4">
+          اكتشفي متعة بناء تطبيقات الويب واكتبي كودكِ الأول بكل فخر وثقة! 💻🚀
+        </p>
+        
+        {/* العبارة الملهمة الجديدة البديلة بخلفية صفراء مبهجة جداً تشد العين */}
+        <p className="text-purple-950 text-base font-bold max-w-2xl mb-10 bg-gradient-to-r from-yellow-300 to-amber-300 px-6 py-3.5 rounded-2xl shadow-md border border-yellow-400">
+          "البرمجة ليست مجرد كتابة سطور، بل هي القوة السحرية التي تمكنكِ من تحويل كل فكرة ذكية في خيالكِ إلى حقيقة ملموسة تغير العالم بلمسة من أصابعكِ!" 💡👑🔥
+        </p>
+
+        {/* لقطة صورة اللابتوب بإطار بنفسجي نيون جذاب */}
+        <div className="w-full max-w-2xl rounded-2xl overflow-hidden shadow-2xl mb-10 border-4 border-fuchsia-400/30">
+          <img 
+            src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=800&q=80" 
+            alt="برمجة"
+            className="w-full h-[360px] object-cover"
+          />
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
+
+        {/* زرار بنفسجي فوشيا لامع ينبض بالحيوية */}
+        <a 
+          href="/courses" 
+          className="bg-gradient-to-r from-purple-600 to-fuchsia-600 hover:from-purple-700 hover:to-fuchsia-700 text-white font-extrabold text-lg px-10 py-4 rounded-2xl shadow-xl shadow-purple-500/20 transition-all transform hover:scale-105 active:scale-95 mb-16"
+        >
+          ابدئي رحلتكِ وتصفحي الكورسات الآن 🚀
+        </a>
       </main>
     </div>
   );
